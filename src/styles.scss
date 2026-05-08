@@ -1,0 +1,41 @@
+:root {
+  --app-bg: #f5f7fb;
+  --app-sidebar: #182335;
+  --app-sidebar-muted: #9fb0c8;
+}
+
+body {
+  background: var(--app-bg);
+  color: #1f2937;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.page-title {
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.content-card {
+  background: #fff;
+  border: 1px solid #e7ecf3;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.125rem 0.5rem rgba(15, 23, 42, 0.04);
+}
+
+.stat-card {
+  border: 0;
+  border-radius: 0.8rem;
+  box-shadow: 0 0.2rem 0.7rem rgba(15, 23, 42, 0.06);
+}
+
+.table > :not(caption) > * > * {
+  vertical-align: middle;
+}
+
+.empty-state {
+  border: 1px dashed #cbd5e1;
+  border-radius: 0.75rem;
+  color: #64748b;
+  padding: 2rem;
+  text-align: center;
+}

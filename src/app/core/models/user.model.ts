@@ -1,0 +1,23 @@
+export type Role = 'ADMIN' | 'RECRUTEUR' | 'CANDIDAT';
+
+export interface User {
+  id: number;
+  firstName: string;
+  lastName: string;
+  email: string;
+  phone?: string;
+  role: Role;
+  enabled: boolean;
+  createdAt?: string;
+  updatedAt?: string;
+}
+
+export interface UserRequest {
+  firstName: string;
+  lastName: string;
+  email: string;
+  password?: string;
+  phone?: string;
+  role: Role;
+  enabled?: boolean;
+}
